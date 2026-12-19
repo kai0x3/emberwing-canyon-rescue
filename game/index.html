@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwing — Canyon Rescue Patrol</title>
+<style>
+  html,body{margin:0;height:100%;background:#10131f;overflow:hidden;font-family:Verdana,Geneva,sans-serif}
+  #wrap{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(120% 120% at 50% 20%,#27304f 0%,#10131f 70%)}
+  canvas{width:min(100vw,160vh);height:min(62.5vw,100vh);display:block;box-shadow:0 24px 80px rgba(0,0,0,.55);cursor:crosshair}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800" aria-label="Emberwing flight game"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
